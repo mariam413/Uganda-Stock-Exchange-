@@ -1,0 +1,8 @@
+{
+  "name": "Remix Uganda Stock Exchange",
+  "description": "Uganda Securities Exchange (USE) stock trading simulator featuring MTN & Airtel Mobile Money wallet, SenteAI Investment Coach, Financial Literacy Academy, Goal-Based Investing, and Gemini AI News Summaries.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
